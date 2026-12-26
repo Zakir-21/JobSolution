@@ -1,0 +1,6 @@
+#practiceContainer .mjs-practice-sticky{top:0!important;margin-top:0!important;padding:8px!important;border-radius:0 0 14px 14px!important;max-height:30vh;overflow-y:auto}
+#practiceContainer .mjs-practice-sticky h2{font-size:clamp(14px,2.5vw,18px)!important;line-height:1.25!important}
+#practiceContainer .mjs-practice-sticky .text-base{font-size:13px!important}
+#practiceContainer .mjs-practice-sticky .text-\[11px\]{font-size:9px!important}
+#practiceContainer .mjs-practice-sticky button{padding:5px 8px!important;font-size:11px!important}
+@media(max-width:560px){#practiceContainer .mjs-practice-sticky{max-height:34vh;padding:6px!important;gap:6px!important}#practiceContainer .mjs-practice-sticky>div>div:first-child{gap:6px!important}#practiceContainer .mjs-practice-sticky .min-w-\[58px\],#practiceContainer .mjs-practice-sticky .min-w-\[62px\]{min-width:48px!important}}

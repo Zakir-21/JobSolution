@@ -1,0 +1,41 @@
+/* Subject/topic labels stay inside their cards on narrow screens. */
+#view-subjects .subject-card,
+#view-subjects .topic-card,
+#view-subjects .subject-card *,
+#view-subjects .topic-card *{
+  min-width:0!important;
+  max-width:100%;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+  word-break:break-word!important;
+  text-align:center;
+}
+#view-subjects .subject-card,
+#view-subjects .topic-card{overflow:hidden!important;box-sizing:border-box!important}
+#view-subjects #breadcrumbBar{
+  display:flex!important;
+  position:sticky;
+  top:0;
+  z-index:25;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+#view-subjects #viewActionButtons{display:flex!important;flex-wrap:wrap;gap:8px}
+.exam-topic-dropdown{
+  display:block!important;
+  max-height:0;
+  overflow:hidden;
+  opacity:0;
+  transform:translateY(-8px);
+  transition:max-height .72s cubic-bezier(.22,.61,.36,1),opacity .48s ease,transform .62s ease;
+  will-change:max-height,opacity,transform;
+}
+.exam-topic-dropdown.is-open{
+  opacity:1;
+  transform:translateY(0);
+}
+@media(prefers-reduced-motion:reduce){
+  .exam-topic-dropdown{transition:none!important}
+}

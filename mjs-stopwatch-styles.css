@@ -1,0 +1,33 @@
+#view-stopwatch .sw-panel{padding:clamp(10px,2.5vw,24px)!important;overflow:hidden}
+#view-stopwatch .sw-clock{position:relative;width:min(100%,960px);aspect-ratio:960/759;margin:0 auto}
+#view-stopwatch .sw-clock>svg{display:block;width:100%;height:100%}
+#view-stopwatch .sw-date{position:absolute;left:47.7%;top:33.7%;width:35%;color:#fff;text-align:center;font-size:clamp(12px,4.55vw,45px);font-weight:400;letter-spacing:-.7px;white-space:nowrap}
+#view-stopwatch .sw-digits{position:absolute;left:18.1%;top:45.2%;width:64.2%;height:22.8%;display:flex;align-items:center;justify-content:space-between;gap:1.5%}
+#view-stopwatch .sw-digit{height:100%;flex:1 1 0;min-width:0}
+#view-stopwatch .sw-time-input{width:29%;min-width:0;height:82%;border:2px solid rgba(255,255,255,.7);border-radius:10px;background:rgba(0,35,105,.16);color:#fff;text-align:center;font-family:inherit;font-weight:700;font-size:clamp(22px,8vw,76px);font-variant-numeric:tabular-nums;outline:none;padding:0 2px;appearance:textfield}
+#view-stopwatch .sw-time-input::-webkit-inner-spin-button,#view-stopwatch .sw-time-input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+#view-stopwatch .sw-input-colon{color:#fff;font-size:clamp(28px,8vw,76px);font-weight:700;line-height:1}
+
+#view-stopwatch .sw-digit svg{width:100%;height:100%;display:block}
+#view-stopwatch .sw-colon{flex:0 0 4.8%;height:100%;position:relative}
+#view-stopwatch .sw-colon:before,#view-stopwatch .sw-colon:after{content:"";position:absolute;left:12%;width:76%;aspect-ratio:1;background:#fff;border-radius:50%}
+#view-stopwatch .sw-colon:before{top:22%}#view-stopwatch .sw-colon:after{bottom:22%}
+#view-stopwatch .sw-hundredths{flex:0 0 20%;height:68%;display:flex;gap:3%;align-items:center;margin-left:1%}
+#view-stopwatch .sw-hundredths .sw-digit{height:100%}
+#view-stopwatch .sw-controls{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:clamp(12px,2vw,22px) auto 20px}
+#view-stopwatch .sw-btn{border:0;border-radius:14px;padding:12px 22px;font-weight:750;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:112px;box-shadow:0 5px 14px #14233b18;transition:transform .12s,opacity .12s}
+#view-stopwatch .sw-btn:active{transform:scale(.97)}#view-stopwatch .sw-btn:disabled{opacity:.42;cursor:not-allowed}
+#view-stopwatch .sw-start{background:#16a36a;color:#fff}#view-stopwatch .sw-start.is-running{background:#e34c58}
+#view-stopwatch .sw-lap{background:#2563c7;color:#fff}#view-stopwatch .sw-reset{background:#e9edf3;color:#344256}
+#view-stopwatch .sw-laps-wrap{max-width:760px;margin:0 auto;border:1px solid #e5eaf0;border-radius:16px;padding:14px;background:#fff}
+#view-stopwatch .sw-lap-list{max-height:320px;overflow:auto}
+#view-stopwatch .sw-lap-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 8px;border-top:1px solid #edf0f4;font-size:14px;font-variant-numeric:tabular-nums}
+#view-stopwatch .sw-lap-row span:nth-child(2),#view-stopwatch .sw-lap-row span:nth-child(3){text-align:right;font-weight:700}
+@media(max-width:560px){#view-stopwatch .sw-btn{flex:1;min-width:0;padding:12px 10px;font-size:14px}#view-stopwatch .sw-laps-wrap{padding:11px}#view-stopwatch .sw-lap-row{font-size:12px}}
+/* Tiny draggable stopwatch overlay: only the live time is visible. */
+#swFloating{position:fixed;z-index:99999;left:auto;right:12px;top:86px;width:154px;height:42px;padding:5px 10px;border:1px solid rgba(20,30,45,.28);border-radius:13px;background:rgba(24,29,38,.30);box-shadow:0 2px 8px rgba(0,0,0,.12);backdrop-filter:blur(1.5px);-webkit-backdrop-filter:blur(1.5px);display:none;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#swFloating.is-visible{display:flex;align-items:center;justify-content:center}
+#swFloating:active{cursor:grabbing}
+#swFloating .sw-float-screen{width:100%;height:100%;border-radius:7px;background:linear-gradient(110deg,rgba(50,184,210,.34),rgba(8,112,239,.34));display:flex;align-items:center;justify-content:center;gap:5px;overflow:hidden}
+#swFloating .sw-float-time{color:#fff;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:1px;font-size:23px;line-height:1;white-space:nowrap;text-shadow:0 1px 2px #064b8a}
+#swFloating .sw-float-dot{color:#fff;font-size:22px;line-height:1;margin-top:-3px}

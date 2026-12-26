@@ -1,0 +1,17 @@
+/* Reference-inspired wavy subject cards */
+.mjs-home-card,.subject-card,.topic-card,.profile-tool-card,.job-topic-card{position:relative;overflow:hidden;border:1px solid #edf0f4!important;border-radius:22px!important;background:#fff!important;box-shadow:0 7px 18px rgba(24,39,75,.10)!important}
+.mjs-home-card:before,.subject-card:before,.topic-card:before,.profile-tool-card:before,.job-topic-card:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 0 0,rgba(91,133,220,.14) 0 18%,transparent 18.5%),radial-gradient(circle at 100% 100%,var(--tile-accent,#5c83d6) 0 16%,transparent 16.5%),linear-gradient(135deg,rgba(245,247,250,.95),rgba(255,255,255,.98) 55%);opacity:.95}
+.mjs-home-card:after,.subject-card:after,.topic-card:after,.profile-tool-card:after,.job-topic-card:after{content:"";position:absolute;left:-18px;bottom:-34px;width:78px;height:78px;border:8px solid var(--tile-accent,#5c83d6);border-radius:50%;opacity:.8;clip-path:inset(0 0 48% 0)}
+.mjs-home-card>* ,.subject-card>*,.topic-card>*,.profile-tool-card>*,.job-topic-card>*{position:relative;z-index:1}
+.mjs-home-card{min-height:150px!important;justify-content:center!important}
+.mjs-home-card:nth-child(4n+2){--tile-accent:#36b9e9}.mjs-home-card:nth-child(4n+3){--tile-accent:#f7bd54}.mjs-home-card:nth-child(4n){--tile-accent:#c55bd8}
+.mjs-home-icon{background:#f4f6f8!important}
+.profile-tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.profile-tool-card{min-height:145px;padding:18px 12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;text-align:center}
+.profile-tool-icon{width:55px;height:55px;border-radius:16px;display:grid;place-items:center;color:#fff;font-size:23px}.profile-tool-icon.blue{background:#4777d5}.profile-tool-icon.cyan{background:#27b3df}.profile-tool-icon.purple{background:#b95bd0}.profile-tool-icon.green{background:#43bd82}
+.profile-tool-card b{font-size:17px}.profile-tool-card small{font-size:12px;color:#64748b}
+.profile-subpanel{scroll-margin-top:15px}
+.profile-question-card{border:1px solid #e5eaf0;border-radius:16px;padding:14px;background:#fff}
+.mjs-bottom-nav{padding-top:12px!important}.mjs-nav-item.active .mjs-nav-icon{border-radius:22px 22px 18px 18px!important;position:relative}.mjs-nav-item.active .mjs-nav-icon:before{content:"";position:absolute;top:-8px;left:30%;width:40%;height:8px;background:#fff;border-radius:0 0 8px 8px}
+#view-subjects .subject-card,#view-subjects .topic-card{min-height:130px;padding:18px;display:flex;align-items:center;justify-content:center;text-align:center}
+@media(max-width:560px){.profile-tools-grid{gap:10px}.profile-tool-card{min-height:132px;padding:13px 8px}.profile-tool-card b{font-size:15px}.mjs-home-card{min-height:135px!important}}

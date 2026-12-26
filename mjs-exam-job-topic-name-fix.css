@@ -1,0 +1,3 @@
+#examTopicsPanel_0 .exam-topic-choice{flex-shrink:0}
+#examSubjectCheckboxes .exam-topic-choice+span{min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+#examSubjectCheckboxes label:has(.exam-topic-choice){min-width:0;max-width:100%}

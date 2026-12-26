@@ -1,0 +1,17 @@
+#practiceQuestionsList.mjs-manual-deck{position:relative;display:block!important;overflow:hidden;min-height:420px;padding:8px 0 18px;touch-action:pan-y;user-select:none}
+.mjs-manual-stage{position:relative;min-height:390px;overflow:hidden;padding:4px 0 14px}
+.mjs-manual-card{position:absolute;top:4px;left:0;width:88%;min-height:360px;max-height:70vh;overflow-y:auto;background:#fff;border:1px solid #dbe3ee;border-radius:24px;padding:18px;box-shadow:0 12px 30px rgba(15,23,42,.13);transition:transform .48s cubic-bezier(.2,.75,.25,1),opacity .4s ease,box-shadow .4s ease;box-sizing:border-box}
+.mjs-manual-card.is-active{z-index:3;transform:translateX(0) scale(1);transform-origin:left center}
+.mjs-manual-card.is-next{z-index:2;left:auto;right:-1%;width:76%;min-height:330px;max-height:64vh;transform:translateX(0) scale(.86);transform-origin:right center;opacity:.82;filter:saturate(.82)}
+.mjs-manual-card.is-exit{transform:translateX(-115%) scale(.82);opacity:0}
+.mjs-manual-card.is-promote{left:0;right:auto;width:88%;transform:translateX(0) scale(1);opacity:1}
+.mjs-manual-card.is-correct{border:3px solid #16a34a;background:#f0fdf4}
+.mjs-manual-card.is-wrong{border:3px solid #e11d48;background:#fff1f2}
+.mjs-manual-card .mjs-manual-option{width:100%;text-align:left;padding:12px;border:1.5px solid #dbe3ee;border-radius:14px;background:#fff;display:flex;gap:10px;align-items:flex-start;margin-top:9px;line-height:1.5;transition:background .2s,border .2s}
+.mjs-manual-card .mjs-manual-option:disabled{opacity:1;cursor:default}
+.mjs-manual-card .mjs-manual-option.is-right{border-color:#16a34a;background:#dcfce7;color:#14532d;font-weight:700}
+.mjs-manual-card .mjs-manual-option.is-selected-wrong{border-color:#e11d48;background:#ffe4e6;color:#881337;font-weight:700}
+.mjs-manual-swipe-hint{font-size:12px;color:#64748b;text-align:center;margin:8px 0 0}
+.mjs-fireworks{position:fixed;inset:0;z-index:9999;pointer-events:none;width:100vw;height:100vh}
+@media(max-width:560px){#practiceQuestionsList.mjs-manual-deck{min-height:390px}.mjs-manual-stage{min-height:370px}.mjs-manual-card{width:89%;padding:15px;min-height:340px}.mjs-manual-card.is-next{width:74%;min-height:315px;right:-3%}}
+@media(prefers-reduced-motion:reduce){.mjs-manual-card{transition:none!important}}

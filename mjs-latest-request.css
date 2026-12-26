@@ -1,0 +1,4 @@
+#view-exam #examActiveRoom>div:first-child{top:0!important;z-index:100!important;border-radius:0 0 18px 18px!important;padding-top:max(10px,env(safe-area-inset-top))!important}
+#view-exam #examActiveRoom{scroll-margin-top:0}
+#featureContent .mjs-panel{box-shadow:0 5px 18px rgba(25,45,80,.06)}
+@media(max-width:560px){#view-exam #examActiveRoom>div:first-child{gap:8px!important}}

@@ -1,0 +1,38 @@
+#featureContent .dare-stage{position:relative;display:block;height:clamp(440px,112vw,650px);max-height:72vh;min-height:390px;overflow:hidden;padding:5px 2px 14px;touch-action:pan-y;user-select:none}
+#featureContent .dare-photo-card{position:absolute;top:4px;left:0;width:82%;height:calc(100% - 18px);min-width:0;aspect-ratio:0.65/1;border-radius:clamp(17px,3vw,28px);overflow:hidden;background-image:var(--dare-art);background-size:100% 100%;background-position:center;box-shadow:0 9px 22px rgba(31,55,85,.13);border:1px solid rgba(255,255,255,.8);transition:opacity .25s,transform .35s,filter .25s}
+#featureContent .dare-photo-card.is-waiting{left:auto;right:0;width:68%;height:calc(100% - 34px);top:18px;z-index:1;opacity:.72;filter:saturate(.75);transform:scale(.9);pointer-events:none}
+#featureContent .dare-photo-card.is-active{z-index:2;opacity:1;transform:translateY(-3px);outline:3px solid rgba(43,116,211,.3);outline-offset:2px}
+#featureContent .dare-photo-card.is-correct{outline:3px solid #16a34a;outline-offset:2px}
+#featureContent .dare-photo-card.is-wrong{outline:3px solid #e11d48;outline-offset:2px}
+#featureContent .dare-card-content{height:100%;display:flex;flex-direction:column;padding:clamp(9px,2vw,17px);gap:clamp(6px,1.2vw,12px);color:#172554}
+#featureContent .dare-card-top{display:flex;justify-content:space-between;gap:4px;font-size:clamp(9px,1.7vw,13px);font-weight:800;color:#183c70}
+#featureContent .dare-question-bubble{background:rgba(255,255,255,.87);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:clamp(8px,1.7vw,14px);min-height:25%;display:grid;place-items:center;text-align:center;box-shadow:0 3px 12px rgba(30,64,100,.08)}
+#featureContent .dare-question-bubble p{font-size:clamp(11px,2vw,16px);font-weight:800;line-height:1.45;max-height:8.5em;overflow:auto}
+#featureContent .dare-options{display:grid;gap:clamp(4px,.8vw,8px);margin-top:auto}
+#featureContent .dare-option{width:100%;display:flex;align-items:flex-start;gap:6px;text-align:left;border:1px solid rgba(60,90,120,.2);border-radius:10px;padding:clamp(6px,1.3vw,10px);background:rgba(255,255,255,.92);font-size:clamp(9px,1.7vw,13px);line-height:1.35;font-weight:600;color:#24364d;min-height:31px}
+#featureContent .dare-option>span{flex:0 0 19px;width:19px;height:19px;display:grid;place-items:center;border-radius:50%;background:#e8f0ff;color:#2454a6;font-size:10px;font-weight:900}
+#featureContent .dare-option:disabled{opacity:1;cursor:default}
+#featureContent .dare-option.option-correct{background:#dcfce7;border:2px solid #16a34a;color:#14532d}
+#featureContent .dare-option.option-wrong{background:#ffe4e6;border:2px solid #e11d48;color:#9f1239}
+#featureContent .dare-feedback{padding:7px 8px;border-radius:10px;text-align:center;font-size:clamp(10px,1.7vw,13px);font-weight:900}
+#featureContent .dare-feedback small{display:block;margin-top:3px;font-weight:700}
+#featureContent .feedback-good{background:#dcfce7;color:#166534} #featureContent .feedback-bad{background:#ffe4e6;color:#9f1239}
+#featureContent .dare-lock-note{text-align:center;font-size:11px;font-weight:800;color:#64748b;margin-top:auto}
+#featureContent .dare-progress{padding:10px 13px;background:#fff;border:1px solid #e5eaf0;border-radius:14px;box-shadow:0 4px 12px rgba(25,45,80,.05)}
+#featureContent .dare-progress>div:first-child{display:flex;justify-content:space-between;font-size:12px;color:#64748b;font-weight:700;margin-bottom:6px}
+#featureContent .dare-progress-track{height:7px;background:#e8eef5;border-radius:9px;overflow:hidden}#featureContent .dare-progress-track i{display:block;height:100%;background:linear-gradient(90deg,#36b9e9,#4f8bdc);border-radius:9px;transition:width .25s}
+#featureContent .dare-stage-shift{animation:dareSlideIn .38s ease-out}
+#featureContent .dare-swipe-hint{text-align:center;font-size:12px;font-weight:800;color:#475569;margin:-3px 0 12px}
+#featureContent .dare-fireworks{position:relative;overflow:hidden;margin:18px auto;padding:22px;text-align:center;border-radius:18px;background:linear-gradient(135deg,#fff7ed,#fdf2f8,#eff6ff);color:#7c2d12;font-weight:900;font-size:clamp(18px,4vw,28px)}
+#featureContent .dare-fireworks span{display:block;font-size:clamp(25px,7vw,48px);animation:dareFirework .8s ease-in-out infinite alternate}
+@keyframes dareFirework{from{transform:scale(.85) rotate(-4deg)}to{transform:scale(1.12) rotate(4deg)}}@keyframes dareSlideIn{from{opacity:.5;transform:translateX(28px)}to{opacity:1;transform:translateX(0)}}
+#featureContent .dare-result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#featureContent .dare-result-card{position:relative;left:auto;right:auto;top:auto;width:auto;height:auto;aspect-ratio:.65/1;display:grid;place-items:center;padding:12px}
+#featureContent .dare-result-inner{width:100%;background:rgba(255,255,255,.88);border-radius:18px;padding:12px 7px;text-align:center;display:grid;justify-items:center;gap:8px;color:#234}
+#featureContent .dare-result-inner>small{font-weight:800;color:#52617c;font-size:clamp(10px,1.8vw,14px)}
+#featureContent .dare-result-inner>strong{font-size:clamp(22px,5vw,36px);font-weight:900;color:#244bb2}
+#featureContent .dare-result-inner>p{font-size:12px;font-weight:700}.dare-result-emoji{font-size:clamp(28px,5vw,42px)}
+#featureContent .dare-result-counts{display:flex;gap:8px;width:100%}#featureContent .dare-result-counts b{flex:1;padding:9px 3px;border-radius:12px;font-size:clamp(18px,4vw,28px)}#featureContent .dare-result-counts small{display:block;font-size:11px}
+#featureContent .dare-good{background:#dcfce7;color:#166534}#featureContent .dare-bad{background:#ffe4e6;color:#be123c}
+#featureContent .dare-restart{background:#244bb2;color:#fff;border-radius:12px;padding:9px 13px;font-weight:800;font-size:13px;width:100%}
+@media(max-width:390px){#featureContent .dare-card-content{padding:7px;gap:5px}#featureContent .dare-question-bubble{padding:6px;border-radius:10px}#featureContent .dare-option{padding:5px 4px;gap:4px}#featureContent .dare-option>span{flex-basis:16px;width:16px;height:16px}}

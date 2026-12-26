@@ -1,0 +1,38 @@
+/* Keep the pinned exam/source label fully inside each question card. */
+#view-subjects .inline-flex.items-center.rounded-full.bg-amber-50,
+#view-subjects span.inline-flex.rounded-full.bg-amber-50,
+#view-subjects .bg-amber-50.border-amber-200\/80{
+  display:flex!important;
+  flex:0 1 auto!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+  align-items:flex-start!important;
+  justify-content:flex-start!important;
+  flex-wrap:wrap!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+  word-break:break-word!important;
+  line-height:1.5!important;
+}
+#view-subjects .inline-flex.items-center.rounded-full.bg-amber-50 > span,
+#view-subjects span.inline-flex.rounded-full.bg-amber-50 > span,
+#view-subjects .bg-amber-50.border-amber-200\/80 > span{
+  min-width:0!important;
+  max-width:100%!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+  word-break:break-word!important;
+}
+#view-subjects .inline-flex.items-center.rounded-full.bg-amber-50 > span:last-child,
+#view-subjects span.inline-flex.rounded-full.bg-amber-50 > span:last-child{
+  flex:1 1 180px!important;
+}
+#view-subjects .mjs-question,
+#view-subjects .question-card,
+#view-subjects article{
+  min-width:0!important;
+  max-width:100%!important;
+  box-sizing:border-box!important;
+}

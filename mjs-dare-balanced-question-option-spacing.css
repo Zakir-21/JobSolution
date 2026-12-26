@@ -1,0 +1,4 @@
+/* Keep a balanced gap between the question and options; don't pin options to the card bottom. */
+#featureContent .dare-options{margin-top:clamp(18px,4vw,38px)!important;}
+#featureContent .dare-feedback{margin-top:8px;}
+@media(max-width:390px){#featureContent .dare-options{margin-top:18px!important;}}

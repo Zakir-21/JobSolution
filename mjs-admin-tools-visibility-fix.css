@@ -1,0 +1,6 @@
+#profileAdminTools{display:none!important}
+#profileAdminTools.admin-visible{display:grid!important}
+#profilePublicTools{display:grid!important}
+#profilePublicTools .profile-tool-card{display:block!important}
+#profilePanel-offline{display:block}
+#profilePanel-offline.hidden{display:none!important}
