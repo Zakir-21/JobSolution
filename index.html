@@ -37,6 +37,7 @@
 <link rel="stylesheet" href="style-08.css"><link rel="stylesheet" href="style-09.css"><link rel="stylesheet" href="mjs-job-name-wrap-fix.css">
 <link rel="stylesheet" href="mjs-exam-job-topic-name-fix.css">
   <link rel="stylesheet" href="mjs-question-meta-fix.css">
+  <link rel="stylesheet" href="suggestions.css">
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col selection:bg-indigo-100 selection:text-indigo-800">
 
@@ -260,12 +261,14 @@
         <button class="mjs-home-card" onclick="openFeature('স্টাডি প্ল্যানার','আপনার পড়াশোনার পরিকল্পনা')"><span class="mjs-home-icon" style="color:#159bca"><i class="fa-solid fa-calendar-days"></i></span><span class="mjs-home-label">স্টাডি প্ল্যানার</span></button>
         <button class="mjs-home-card" onclick="startDareGame()"><span class="mjs-home-icon" style="color:#6655d9"><i class="fa-solid fa-gamepad"></i></span><span class="mjs-home-label">ডু অর ডাই</span></button>
         <button class="mjs-home-card" onclick="switchTab('stopwatch')"><span class="mjs-home-icon" style="color:#168ee9"><i class="fa-solid fa-stopwatch"></i></span><span class="mjs-home-label">Stopwatch</span></button>
+        <button class="mjs-home-card" onclick="switchTab('suggestions');sugShow()"><span class="mjs-home-icon" style="color:#d58a12"><i class="fa-solid fa-lightbulb"></i></span><span class="mjs-home-label">সাজেশন</span></button>
         
       </div>
       <div id="homeCustomCards" class="mjs-home-grid"></div>
     </section>
 
     <!-- Stopwatch page: clock body follows the supplied reference design -->
+    <section id="view-suggestions" class="hidden space-y-5"><div id="sugRoot"></div></section>
     <section id="view-stopwatch" class="hidden space-y-5">
       <div class="flex items-center justify-between gap-3 flex-wrap">
         <button onclick="switchTab('home')" class="mjs-secondary"><i class="fa-solid fa-arrow-left mr-1"></i> Home</button>
@@ -12937,6 +12940,7 @@
 <div id="mjsPhotoCard" aria-modal="true" role="dialog"><div class="mjs-pc-wrap"><button type="button" class="mjs-pc-close" aria-label="বন্ধ করুন" onclick="mjsClosePhotoCard()">✕</button><div id="mjsPhotoCardBody"></div></div></div>
 <script src="mjs-question-actions-js.js"></script>
   <script src="asset-inliner.js"></script>
+  <script src="suggestions.js"></script>
 </body></html>
 
 <link rel="stylesheet" href="mjs-profile-panels-popup.css">
