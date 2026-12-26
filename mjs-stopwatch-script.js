@@ -55,6 +55,6 @@
   load();createFloating();render();renderLaps();hookNavigation();
   if(running)tick();
   // Save a checkpoint periodically; the epoch start time also lets the timer continue across reloads.
-  setInterval(()=>{if(running)save();renderFloating()},250);
+  setInterval(()=>{if(running){save();renderFloating()}},250);
   window.addEventListener('pagehide',save);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
 })();
